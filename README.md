@@ -48,6 +48,8 @@ La cartografía conserva sus propiedades originales, pero amplía sus posibilida
 
 ![Diagrama de hibridación de Pokémon GO](imagenes/pokemon_go.png)
 
+*Figura 1. Representación de la hibridación, remezclabilidad profunda y amplificación en Pokémon GO. Fuente: esquema propio basado en Manovich (2013), imagen generada mediante IA.*
+
 [Ver infografía en tamaño completo](imagenes/pokemon_go.png)
 
 ### 4. Reflexión y conclusión
