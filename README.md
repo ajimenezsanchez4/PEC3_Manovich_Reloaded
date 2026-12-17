@@ -79,6 +79,17 @@ En conclusión, Pokémon GO puede interpretarse como una nueva especie de **medi
   *It's time to #RediscoverGO!*
   [Vídeo]. YouTube.
   https://www.youtube.com/watch?v=HquX9Ttt4eQ
+
+- Keibron Gamer. (2018, 11 de octubre).
+  [Captura de Pokémon mediante realidad aumentada RA+](https://www.youtube.com/watch?v=7SYHXamKLLk) [Vídeo]. YouTube.
+
+- YuB. (2016, 10 de julio).
+  [Exploración del territorio y desplazamiento del personaje por el mapa de Pokémon GO](https://www.youtube.com/watch?v=UovmqmyqP-4) [Vídeo]. YouTube.
+
+- Olney, A. (2016, 6 de julio).
+  [Video: Here's What Pokémon GO Looks Like in the Real World](https://www.nintendolife.com/news/2016/07/video_heres_what_pokemon_go_looks_like_in_the_real_world).
+  Nintendo Life.
+  
 ---
 
 ## Caso 2. Adobe Character Animator: cuando el intérprete se convierte en animador
