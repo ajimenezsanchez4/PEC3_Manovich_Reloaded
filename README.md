@@ -134,6 +134,14 @@ En Adobe Character Animator podemos observar esta **amplificación**:
 | Ilustración | Representar gráficamente personajes. | Manipular personajes digitales de manera interactiva. |
 | Interpretación actoral | Expresar emociones y movimientos corporales. | Generar una animación sincronizada mediante el software. |
 
+#### Representación gráfica de la hibridación
+
+![Diagrama de hibridación de Adobe Character Animator](imagenes/adobe_character_animator.png)
+
+*Figura 2. Representación de la hibridación, remezclabilidad profunda y amplificación en Adobe Character Animator. Fuente: esquema propio basado en Manovich (2013), imagen generada mediante IA.*
+
+[Ver infografía en tamaño completo](imagenes/adobe_character_animator.png)
+
 ### 5. Reflexión y conclusión
 
 Desde una perspectiva cultural, creo que Adobe Character Animator facilita la creación de contenidos animados a usuarios que no poseen conocimientos avanzados sobre animación 2D. Gracias al software, el usuario puede convertirse tanto en intérprete como en animador, utilizando sus gestos, movimientos, expresiones faciales y voz para crear animaciones. Esto amplía las posibilidades de expresión en ámbitos como la educación, la comunicación y el entretenimiento.
