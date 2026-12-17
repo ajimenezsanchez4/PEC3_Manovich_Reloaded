@@ -69,6 +69,16 @@ En conclusión, Pokémon GO puede interpretarse como una nueva especie de **medi
 - Pokémon GO. (s. f.). [Capturar Pokémon en modo RA](https://niantic.helpshift.com/hc/es/6-pokemon-go/faq/28-catching-pokemon-in-ar-mode-1712012768/).
 - Pokémon GO. (2024). [Rediscover Pokémon GO](https://pokemongo.com/en/rediscovergo).
 
+#### Recursos audiovisuales
+- Nintendo of America. (2016, 15 de junio).
+  *Pokémon GO - Demonstration - Nintendo E3 2016*
+  [Vídeo]. YouTube.
+  https://www.youtube.com/watch?v=qqbsdqjgj-k
+
+- Pokémon GO. (2024, 15 de abril).
+  *It's time to #RediscoverGO!*
+  [Vídeo]. YouTube.
+  https://www.youtube.com/watch?v=HquX9Ttt4eQ
 ---
 
 ## Caso 2. Adobe Character Animator: cuando el intérprete se convierte en animador
