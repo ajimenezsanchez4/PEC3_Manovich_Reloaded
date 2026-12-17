@@ -6,6 +6,8 @@ PEC 3 - Cultura Digital (UOC). Análisis de dos casos de hibridación de medios 
 
 ## Cultura Digital - UOC
 
+**Autor:** Antonio Manuel Jiménez Sáncjhez
+
 **Curso académico:** 2026-2027
 
 **Fecha:** Diciembre de 2026
