@@ -44,6 +44,12 @@ Lo explicado anteriormente puede relacionarse con el concepto de **amplificació
 
 La cartografía conserva sus propiedades originales, pero amplía sus posibilidades al integrarse con la geolocalización GPS y las técnicas propias de los videojuegos, convirtiendo el territorio en un escenario de interacción lúdica. Del mismo modo, la realidad aumentada combina las técnicas de representación tridimensional y captura de imágenes mediante la cámara, incorporando personajes virtuales al entorno visual del jugador.
 
+#### Representación gráfica de la hibridación
+
+![Diagrama de hibridación de Pokémon GO](imagenes/pokemon_go.png)
+
+[Ver infografía en tamaño completo](imagenes/pokemon_go.png)
+
 ### 4. Reflexión y conclusión
 
 Desde una perspectiva cultural, esta integración ha modificado nuestra manera de experimentar el territorio. Pokémon GO nos permite explorar el espacio físico a través del entorno virtual que proporciona el juego, abriendo nuevas posibilidades de interacción lúdica.
