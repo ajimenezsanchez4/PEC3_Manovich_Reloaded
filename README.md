@@ -139,4 +139,9 @@ Como conclusión personal, considero que constituye un caso de **hibridación pr
 
 ## Declaración del uso de inteligencia artificial
 
-Durante la preparación de esta PEC se ha utilizado ChatGPT, de OpenAI, como herramienta de apoyo para la selección de los casos de hibridación, la comprensión de conceptos teóricos de Lev Manovich, la búsqueda de documentación complementaria, la consulta de resúmenes y ejemplos orientativos de análisis, la supervisión ortográfica, gramatical y sintáctica de la escritura, así como para reducir la extensión de los ensayos originales y ajustarlos al número aproximado de palabras establecido en el enunciado, respetando las ideas y los argumentos del autor. También se ha utilizado para la organización y maquetación del documento en formato Markdown.
+Durante la preparación de esta PEC se ha utilizado ChatGPT, de OpenAI, como herramienta de apoyo en las siguientes tareas:
+
+- Selección de los casos de hibridación.
+- Búsqueda de documentación complementaria.
+- Supervisión ortográfica, gramatical y sintáctica de los ensayos.
+- Organización y maquetación del documento en formato Markdown.
