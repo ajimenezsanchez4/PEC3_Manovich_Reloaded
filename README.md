@@ -156,6 +156,20 @@ Como conclusión personal, considero que constituye un caso de **hibridación pr
 - Adobe. (s. f.). [Grabar y reproducir escenas en Adobe Character Animator](https://helpx.adobe.com/es/adobe-character-animator/desktop/recording-and-playback/record-and-playback.html).
 - Adobe. (s. f.). [Introducción a Adobe Character Animator](https://helpx.adobe.com/es/adobe-character-animator/desktop/using/video/getting-started-in-adobe-character-animator.html).
 
+#### Recursos audiovisuales
+
+- Okay Samurai. (2020, 23 de enero).
+  [Getting Started in Adobe Character Animator](https://www.youtube.com/watch?v=7GKCw4f1UrI) [Vídeo]. YouTube.
+
+- [Body Tracking - Captura del movimiento corporal](https://youtu.be/gWBLAcTWH5Q) [Vídeo]. YouTube.
+
+- Okay Samurai. (2021, 26 de abril).
+  [Creating Lip Sync Mouths (Adobe Character Animator Tutorial)](https://youtu.be/sc9S65Zn9XQ) [Vídeo]. YouTube.
+
+- [Creating an Animated Livestream](https://youtu.be/0Va3_e-4bKE) [Vídeo]. YouTube.
+
+- [Creating a Photoshop Puppet](https://youtu.be/o0qYSvxyCQ8) [Vídeo]. YouTube.
+
 ---
 
 ## Declaración del uso de inteligencia artificial
