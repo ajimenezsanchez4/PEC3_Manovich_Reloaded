@@ -44,9 +44,11 @@ Lo explicado anteriormente puede relacionarse con el concepto de **amplificació
 
 La cartografía conserva sus propiedades originales, pero amplía sus posibilidades al integrarse con la geolocalización GPS y las técnicas propias de los videojuegos, convirtiendo el territorio en un escenario de interacción lúdica. Del mismo modo, la realidad aumentada combina las técnicas de representación tridimensional y captura de imágenes mediante la cámara, incorporando personajes virtuales al entorno visual del jugador.
 
-#### Representación gráfica de la hibridación
+<h4 align="center"><strong>Representación gráfica de la hibridación</strong></h4>
 
-![Diagrama de hibridación de Pokémon GO](imagenes/pokemon_go.png)
+<p align="center">
+  <img src="imagenes/pokemon_go.png" width="500" alt="Diagrama de Pokémon GO">
+</p>
 
 *Figura 1. Representación de la hibridación, remezclabilidad profunda y amplificación en Pokémon GO. Fuente: esquema propio basado en Manovich (2013), imagen generada mediante IA.*
 
@@ -142,9 +144,11 @@ En Adobe Character Animator podemos observar esta **amplificación**:
 | Ilustración | Representar gráficamente personajes. | Manipular personajes digitales de manera interactiva. |
 | Interpretación actoral | Expresar emociones y movimientos corporales. | Generar una animación sincronizada mediante el software. |
 
-#### Representación gráfica de la hibridación
+<h4 align="center"><strong>Representación gráfica de la hibridación</strong></h4>
 
-![Diagrama de hibridación de Adobe Character Animator](imagenes/adobe_character_animator.png)
+<p align="center">
+  <img src="imagenes/adobe_character_animator.png" width="500" alt="Diagrama de Pokémon GO">
+</p>
 
 *Figura 2. Representación de la hibridación, remezclabilidad profunda y amplificación en Adobe Character Animator. Fuente: esquema propio basado en Manovich (2013), imagen generada mediante IA.*
 
